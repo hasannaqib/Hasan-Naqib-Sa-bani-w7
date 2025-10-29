@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio JKT48 - Oshi Favorit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar container">
+      <div class="logo">JKT<span>48</span></div>
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link active" data-show="beranda">Beranda</a></li>
+        <li><a href="#" class="nav-link" data-show="tentang">Tentang</a></li>
+        <li><a href="#" class="nav-link" data-show="proyek">Proyek</a></li>
+        <li><a href="#" class="nav-link" data-show="kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Beranda -->
+    <section id="beranda" class="section-flex">
+      <div class="home-text">
+        <span class="sub-title">JKT48</span>
+        <h1>Hasan Naqib</h1>
+        <p>Selamat datang di halaman portfolio Hasan. Disini kamu bisa melihat kegiatan terbaru saya bersama JKT48.</p>
+        <button class="btn-get-in-touch" data-show="proyek">Lihat Proyek</button>
+      </div>
+      <div class="home-image">
+        <img src="image.png" alt="Oshi JKT48" />
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section-flex" style="display:none;">
+      <div class="about-text">
+        <span class="sub-title">Tentang Freya JKT48</span>
+        <h2>Freya Jayawardana</h2>
+        <p>Freya Jayawardana adalah salah satu member favorit JKT48 yang dikenal karena kemampuan menari dan bernyanyi. Aktif dalam berbagai konser, event, dan kegiatan bersama fans.</p>
+      </div>
+      <div class="about-image">
+        <img src="https://i.pinimg.com/736x/49/95/4b/49954b4ccc8e15c4bed5c222f577ccc2.jpg" alt="Oshi JKT48" />
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" style="display:none;">
+      <span class="sub-title center-title">PROYEK JKT48</span>
+      <h2 class="center-title">Kegiatan & Penampilan</h2>
+      <div class="projects-list">
+        <div class="project-card">
+          <img src="https://i.pinimg.com/736x/1e/ac/25/1eac250516ce6fef51b8260aa5770598.jpg" alt="Konser JKT48" />
+          <h3>Konser Live</h3>
+          <p>Tampil di panggung bersama semua member JKT48.</p>
+        </div>
+        <div class="project-card">
+          <img src="https://i.pinimg.com/736x/8f/9a/ce/8f9ace4cb3eb228b415d5c78bf9b3a9a.jpg" alt="Single Release" />
+          <h3>Rilis Single</h3>
+          <p>Menyanyi dan menari untuk single terbaru JKT48.</p>
+        </div>
+        <div class="project-card">
+          <img src="https://i.pinimg.com/736x/1b/a1/c8/1ba1c85e656466f1465710109a2460f9.jpg" alt="Meet & Greet" />
+          <h3>Meet & Greet</h3>
+          <p>Bertemu fans dan foto bersama dalam event resmi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" style="display:none;">
+      <span class="sub-title center-title">KONTAK</span>
+      <h2 class="center-title">Hubungi Saya</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+  <div class="footer-container container">
+    <div class="footer-left">
+      <p>&copy; 2025 Portfolio JKT48. Semua hak dilindungi.</p>
+    </div>
+    <div class="footer-right">
+      <p>Hubungi: <a href="mailto:hasan@example.com">hasan@example.com</a></p>
+      <p>Follow: 
+        <a href="#">Instagram</a> | 
+        <a href="#">Twitter</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
